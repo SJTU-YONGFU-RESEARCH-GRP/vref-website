@@ -1,4 +1,4 @@
-/* Guided tour (adapted from flip-flop-website/tour.js). */
+/* Guided tour. */
 (function () {
   'use strict';
   const KEY = 'vref_lab_tour_seen_v1';

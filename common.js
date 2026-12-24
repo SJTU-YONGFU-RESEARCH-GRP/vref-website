@@ -88,7 +88,7 @@ const tip = {
   hide() { const el = $('#tip'); if (el) el.style.display = 'none'; },
 };
 
-/* Reading progress, contents drawer and back-to-top (adapted from flip-flop-website). */
+/* Reading progress, contents drawer and back-to-top. */
 const toc = {
   headings: [],
   build(root) {

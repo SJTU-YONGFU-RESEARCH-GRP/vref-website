@@ -1,5 +1,4 @@
-/* VREF LAB theme. Adapted from flip-flop-website/styles.css
-   (SJTU-YONGFU-RESEARCH-GRP, CC BY 4.0); see README.md for what changed. */
+/* VREF LAB theme. */
 @font-face { font-family: 'Inter'; font-weight: 100 900; font-display: swap; src: url(vendor/fonts/inter-latin-wght-normal.woff2) format('woff2'); }
 @font-face { font-family: 'Inter'; font-weight: 100 900; font-display: swap; src: url(vendor/fonts/inter-greek-wght-normal.woff2) format('woff2'); unicode-range: U+0370-03FF; }
 @font-face { font-family: 'JetBrains Mono'; font-weight: 100 800; font-display: swap; src: url(vendor/fonts/jetbrains-mono-latin-wght-normal.woff2) format('woff2'); }
