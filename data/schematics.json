@@ -6,6 +6,7 @@
    "source": "Fig. 2",
    "note": "",
    "kinds": [
+    "hvt",
     "load",
     "n",
     "native",
@@ -53,6 +54,7 @@
    "source": "Fig. 1",
    "note": "Each buffer drives a PMOS body from its source, which keeps n-well leakage out of the reference path. The buffers' bias circuits and the trimming branches are not shown.",
    "kinds": [
+    "hvt",
     "load",
     "n",
     "native",
@@ -70,6 +72,7 @@
    "source": "Fig. 1",
    "note": "One MC and MN pair is drawn for four binary-weighted branches that trim the temperature coefficient.",
    "kinds": [
+    "hvt",
     "load",
     "n",
     "native",
@@ -190,8 +193,9 @@
    "file": "li2025tvlsi.svg",
    "variant": "",
    "source": "Fig. 2(a)",
-   "note": "One CP and N pair is drawn for five binary-weighted branches. 400 diode-connected PMOS divide the voltage, and the multiplexer picks one of 64 taps.",
+   "note": "One CP and N pair is drawn for five binary-weighted branches. 400 diode-connected low-threshold PMOS divide the voltage, and the multiplexer picks one of 64 taps.",
    "kinds": [
+    "hvt",
     "load",
     "n",
     "native",
@@ -241,6 +245,7 @@
    "source": "Fig. 14(a)",
    "note": "Each buffer drives a PMOS body from its source. The buffers' bias circuits and the trimming branches are not shown.",
    "kinds": [
+    "hvt",
     "load",
     "n",
     "native",
@@ -256,7 +261,7 @@
    "file": "cordova2016cmos.svg",
    "variant": "",
    "source": "Fig. 14(a)",
-   "note": "The paper also shows a version with two stacked zero-threshold devices in place of M3, for better supply rejection.",
+   "note": "M1 and M2 are the same type of transistor in different sizes. The paper also shows a version with two stacked zero-threshold devices in place of M3, for better supply rejection.",
    "kinds": [
     "load",
     "n",
@@ -272,7 +277,7 @@
    "file": "oliveira2018cmos.svg",
    "variant": "",
    "source": "Fig. 7(a)",
-   "note": "A 4T version puts a second native device in series with M3 for better supply rejection.",
+   "note": "M1 and M2 are the same type of transistor; their sizes set the threshold difference. A 4T version puts a second native device in series with M3 for better supply rejection.",
    "kinds": [
     "load",
     "n",
@@ -322,7 +327,7 @@
    "file": "wang2018cmos.svg",
    "variant": "",
    "source": "Fig. 1(b)",
-   "note": "M7 to M9 start the circuit and then switch off. M7 is a PMOS used as a capacitor.",
+   "note": "M7 to M9 start the circuit and then switch off. M7 is a transistor used as a capacitor.",
    "kinds": [
     "aux",
     "hvt",
@@ -361,6 +366,7 @@
    "note": "M10 to M12 draw off the part of the bias current that grows with supply. M7 to M9 start the circuit; M7 is a MOS capacitor. The trimming block and a test switch are not shown.",
    "kinds": [
     "aux",
+    "hvt",
     "load",
     "n",
     "p",
@@ -552,7 +558,7 @@
    "file": "shao2021hybrid.svg",
    "variant": "",
    "source": "Fig. 4",
-   "note": "Two threshold-difference pairs, MN1 with MN2 and MN3 with MN4, sit on the PNP. MA1 to MA3 correct curvature. The output trimming network and its buffer are not shown.",
+   "note": "The PNP gives a CTAT voltage. MN1 and MN2 add a threshold difference, and MN3 and MN4, two identical devices, add a PTAT voltage. MA1 to MA3 correct curvature. The output trimming network and its buffer are not shown.",
    "kinds": [
     "aux",
     "hvt",

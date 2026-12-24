@@ -63,8 +63,8 @@
 <polyline points="220,170 220,187 234,187" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="220,230 220,213 234,213" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="234,182 234,218" fill="none" stroke="#151b20" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="241,186 241,214" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="241,200 260,200" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="242.5,186 242.5,214" fill="none" stroke="#151b20" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="242.5,200 260,200" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="211" y="205" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#151b20" text-anchor="end">M1</text>
 <polyline points="220,230 220,250" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="210,250 230,250" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
@@ -90,8 +90,8 @@
 <polyline points="370,170 370,187 384,187" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="370,230 370,213 384,213" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="384,182 384,218" fill="none" stroke="#151b20" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="391,186 391,214" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="391,200 410,200" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="392.5,186 392.5,214" fill="none" stroke="#151b20" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="392.5,200 410,200" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="361" y="205" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#151b20" text-anchor="end">M11</text>
 <polyline points="370,230 370,250" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="360,250 380,250" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
@@ -100,8 +100,8 @@
 <polyline points="465,170 465,187 451,187" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="465,230 465,213 451,213" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="451,182 451,218" fill="none" stroke="#151b20" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="444,186 444,214" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="444,200 425,200" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="442.5,186 442.5,214" fill="none" stroke="#151b20" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="442.5,200 425,200" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="474" y="205" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#151b20" text-anchor="start">M12</text>
 <polyline points="410,200 425,200" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="418,200 418,150 370,150" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
@@ -122,8 +122,8 @@
 <polyline points="600,170 600,187 586,187" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="600,230 600,213 586,213" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="586,182 586,218" fill="none" stroke="#151b20" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="579,186 579,214" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="579,200 560,200" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="577.5,186 577.5,214" fill="none" stroke="#151b20" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="577.5,200 560,200" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="609" y="205" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#151b20" text-anchor="start">M2</text>
 <polyline points="600,230 600,250" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
 <polyline points="590,250 610,250" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>

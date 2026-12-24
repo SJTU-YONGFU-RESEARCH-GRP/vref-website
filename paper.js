@@ -33,7 +33,7 @@ function specsHtml(designs, techniques) {
 const SCHEM_KEY = {
   src: '<i class="chip" style="background:#fff0b9"></i>Current source',
   load: '<i class="chip" style="background:#e2dfff"></i>Active load',
-  aux: '<i class="chip" style="background:#dcebf5"></i>Regulation, bias or start-up',
+  aux: '<i class="chip" style="background:#dcebf5"></i>Regulation, bias, start-up or trimming',
   native: '<i class="bar"></i><i class="bar thick"></i>Heavy channel bar: native, near-zero threshold',
   hvt: '<i class="bar thick"></i><i class="bar"></i>Heavy gate bar: high threshold or thick oxide',
 };
