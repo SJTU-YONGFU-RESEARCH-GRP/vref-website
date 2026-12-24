@@ -135,6 +135,26 @@ function revealTab() {
 const tabSizes = new ResizeObserver(revealTab);
 $$('.tab-btn').forEach(b => tabSizes.observe(b));
 
+/* Live star count from GitHub, kept for five minutes. Without an answer the button shows no number. */
+async function showStars() {
+  const KEY = 'vref_stars', badge = $('#star-count'), link = badge.closest('a');
+  let saved = null;
+  try { saved = JSON.parse(localStorage.getItem(KEY)); } catch { /* storage is off or unreadable */ }
+  let n = saved && Date.now() - saved.at < 3e5 ? saved.n : null;
+  if (!Number.isInteger(n)) {
+    try {
+      const reply = await fetch(`https://api.github.com/repos${new URL(link.href).pathname}`);
+      n = (await reply.json()).stargazers_count;
+    } catch { /* offline or blocked */ }
+    if (!Number.isInteger(n)) return;
+    try { localStorage.setItem(KEY, JSON.stringify({ n, at: Date.now() })); } catch { /* storage is off */ }
+  }
+  badge.textContent = n.toLocaleString('en-US');
+  badge.hidden = false;
+  link.setAttribute('aria-label', `Star on GitHub, ${n} ${n === 1 ? 'star' : 'stars'} so far`);
+}
+showStars();
+
 function typing(e) {
   return e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || '');
 }

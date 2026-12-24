@@ -17,7 +17,7 @@ The pages load JSON over HTTP, so opening `index.html` as a file will not work.
 python3 -m http.server 8765
 ```
 
-Then open <http://localhost:8765/>. There is no build step and nothing is loaded from other sites.
+Then open <http://localhost:8765/>. There is no build step. The only thing loaded from another site is the star count, from the GitHub API.
 
 ## Files
 

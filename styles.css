@@ -696,6 +696,9 @@ footer.site { max-width: 1260px; margin: 0 auto; padding: 6px 20px 90px; font-si
   .header-actions .btn-neo .word, .brand-meta { display: none; }
   .header-actions .btn-neo { padding: 7px 10px; }
 }
+@media (max-width: 360px) {
+  #star-count { display: none; }
+}
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
