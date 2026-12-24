@@ -48,4 +48,3 @@ The Star button in `index.html` and `paper.html` links to `SJTU-YONGFU-RESEARCH-
 Content is licensed under [CC BY 4.0](LICENSE), except for the third-party files in `vendor/`.
 
 - **Specs, equations and ratings:** K. K. Cheah et al., "Picowatt CMOS Voltage References for IoT Applications: A Review of Architectures, Compensation Techniques, and Performance Tradeoffs," *Integrated Circuits and Systems*, 2026, [doi:10.23919/ICS.2026.3717584](https://doi.org/10.23919/ICS.2026.3717584), CC BY 4.0.
-- **Theme, contents drawer and tour:** adapted from [flip-flop-website](https://github.com/SJTU-YONGFU-RESEARCH-GRP/flip-flop-website), CC BY 4.0. Changes: fonts are bundled, unused styles are removed, and the scripts are rewritten for this data.
