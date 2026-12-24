@@ -1,0 +1,589 @@
+{
+ "seok2012cmos": [
+  {
+   "file": "seok2012cmos.svg",
+   "variant": "",
+   "source": "Fig. 2",
+   "note": "",
+   "kinds": [
+    "load",
+    "n",
+    "native",
+    "src"
+   ],
+   "width": 203,
+   "height": 232
+  }
+ ],
+ "albano2015cmos": [
+  {
+   "file": "albano2015cmos.svg",
+   "variant": "",
+   "source": "Fig. 1",
+   "note": "Both transistors are the same type. The threshold difference comes from their channel lengths.",
+   "kinds": [
+    "load",
+    "n",
+    "src"
+   ],
+   "width": 203,
+   "height": 232
+  }
+ ],
+ "dong2016cmos": [
+  {
+   "file": "dong2016cmos.svg",
+   "variant": "",
+   "source": "Fig. 3",
+   "note": "The left branch makes the body bias of M1. Dotted lines stand for more diode-connected devices.",
+   "kinds": [
+    "aux",
+    "load",
+    "p",
+    "src"
+   ],
+   "width": 453,
+   "height": 382
+  }
+ ],
+ "dennis2017cmos": [
+  {
+   "file": "dennis2017cmos.svg",
+   "variant": "",
+   "source": "Fig. 1",
+   "note": "Each buffer drives a PMOS body from its source, which keeps n-well leakage out of the reference path. The buffers' bias circuits and the trimming branches are not shown.",
+   "kinds": [
+    "load",
+    "n",
+    "native",
+    "p",
+    "src"
+   ],
+   "width": 271,
+   "height": 472
+  }
+ ],
+ "lee2017cmos": [
+  {
+   "file": "lee2017cmos.svg",
+   "variant": "",
+   "source": "Fig. 1",
+   "note": "One MC and MN pair is drawn for four binary-weighted branches that trim the temperature coefficient.",
+   "kinds": [
+    "load",
+    "n",
+    "native",
+    "p",
+    "src"
+   ],
+   "width": 336,
+   "height": 552
+  }
+ ],
+ "wang2017cmos": [
+  {
+   "file": "wang2017cmos.svg",
+   "variant": "",
+   "source": "Fig. 1(c)",
+   "note": "MREG shields MN from supply changes without extra current.",
+   "kinds": [
+    "aux",
+    "load",
+    "n",
+    "p",
+    "src"
+   ],
+   "width": 213,
+   "height": 312
+  }
+ ],
+ "fassio2021cmos": [
+  {
+   "file": "fassio2021cmos.svg",
+   "variant": "",
+   "source": "Fig. 2",
+   "note": "M5 and M6 bias the p-well of M1 to M3. M7 and M8 hold the deep n-well at nearly the same voltage, so the well junction barely leaks.",
+   "kinds": [
+    "aux",
+    "load",
+    "n",
+    "src"
+   ],
+   "width": 583,
+   "height": 392
+  }
+ ],
+ "qiao2021cmos": [
+  {
+   "file": "qiao2021cmos.svg",
+   "variant": "",
+   "source": "Fig. 2",
+   "note": "The first stage, M1 and M2, regulates the supply VA of the second stage.",
+   "kinds": [
+    "aux",
+    "load",
+    "n",
+    "p",
+    "src"
+   ],
+   "width": 363,
+   "height": 312
+  }
+ ],
+ "bhattacharjee2022tvlsi": [
+  {
+   "file": "bhattacharjee2022tvlsi.svg",
+   "variant": "",
+   "source": "Fig. 7(a)",
+   "note": "M3 to M5 hold the voltage across M1 constant. A separate block, not shown, sets VBODY.",
+   "kinds": [
+    "aux",
+    "hvt",
+    "load",
+    "n",
+    "p",
+    "src"
+   ],
+   "width": 473,
+   "height": 322
+  }
+ ],
+ "sawigun2022asscc": [
+  {
+   "file": "sawigun2022asscc.svg",
+   "variant": "",
+   "source": "Fig. 2",
+   "note": "Drawn for the fabricated chip, which has three outputs. M3 and M4 are the regulation loops; VREF1 is the best regulated.",
+   "kinds": [
+    "aux",
+    "hvt",
+    "load",
+    "n",
+    "native",
+    "src"
+   ],
+   "width": 243,
+   "height": 392
+  }
+ ],
+ "wang2023": [
+  {
+   "file": "wang2023.svg",
+   "variant": "",
+   "source": "Fig. 2",
+   "note": "Biasing the bodies of MP1 and MP3 from their drains helps cancel process variation.",
+   "kinds": [
+    "aux",
+    "hvt",
+    "load",
+    "n",
+    "native",
+    "p",
+    "src"
+   ],
+   "width": 225,
+   "height": 472
+  }
+ ],
+ "li2025tvlsi": [
+  {
+   "file": "li2025tvlsi.svg",
+   "variant": "",
+   "source": "Fig. 2(a)",
+   "note": "One CP and N pair is drawn for five binary-weighted branches. 400 diode-connected PMOS divide the voltage, and the multiplexer picks one of 64 taps.",
+   "kinds": [
+    "load",
+    "n",
+    "native",
+    "p",
+    "src"
+   ],
+   "width": 456,
+   "height": 532
+  }
+ ],
+ "li2025tcsii_pr": [
+  {
+   "file": "li2025tcsii_pr.svg",
+   "variant": "",
+   "source": "Fig. 1(a)",
+   "note": "M1 and M2 pre-regulate VX. VREF feeds back to both the gate and the body of M2.",
+   "kinds": [
+    "aux",
+    "load",
+    "p",
+    "src"
+   ],
+   "width": 413,
+   "height": 312
+  }
+ ],
+ "ji2025tcas": [
+  {
+   "file": "ji2025tcas_dldr.svg",
+   "variant": "DLDR",
+   "source": "Fig. 4(a)",
+   "note": "The replica drives the bodies of the main stack, so n-well leakage loads the replica instead of VREF. CM, NM, CR and NR are sized by a 5-bit code.",
+   "kinds": [
+    "aux",
+    "load",
+    "n",
+    "native",
+    "p",
+    "src"
+   ],
+   "width": 424,
+   "height": 576
+  },
+  {
+   "file": "ji2025tcas_dlab.svg",
+   "variant": "DLAB",
+   "source": "Fig. 14(a)",
+   "note": "Each buffer drives a PMOS body from its source. The buffers' bias circuits and the trimming branches are not shown.",
+   "kinds": [
+    "load",
+    "n",
+    "native",
+    "p",
+    "src"
+   ],
+   "width": 271,
+   "height": 552
+  }
+ ],
+ "cordova2016cmos": [
+  {
+   "file": "cordova2016cmos.svg",
+   "variant": "",
+   "source": "Fig. 14(a)",
+   "note": "The paper also shows a version with two stacked zero-threshold devices in place of M3, for better supply rejection.",
+   "kinds": [
+    "load",
+    "n",
+    "native",
+    "src"
+   ],
+   "width": 211,
+   "height": 312
+  }
+ ],
+ "oliveira2018cmos": [
+  {
+   "file": "oliveira2018cmos.svg",
+   "variant": "",
+   "source": "Fig. 7(a)",
+   "note": "A 4T version puts a second native device in series with M3 for better supply rejection.",
+   "kinds": [
+    "load",
+    "n",
+    "native",
+    "src"
+   ],
+   "width": 211,
+   "height": 312
+  }
+ ],
+ "cordova2017cmos": [
+  {
+   "file": "cordova2017cmos.svg",
+   "variant": "",
+   "source": "Fig. 2",
+   "note": "VREF biases M1, so the circuit supplies its own current. An optional cascode on M1 improves line sensitivity but needs a 0.6 V supply; it is not drawn.",
+   "kinds": [
+    "hvt",
+    "load",
+    "n",
+    "p",
+    "src"
+   ],
+   "width": 427,
+   "height": 362
+  }
+ ],
+ "oliveira2017cmos": [
+  {
+   "file": "oliveira2017cmos.svg",
+   "variant": "",
+   "source": "Fig. 2(a)",
+   "note": "VREF biases M1, so the circuit supplies its own current. Drawn as fabricated, without the optional cascode on M1.",
+   "kinds": [
+    "hvt",
+    "load",
+    "n",
+    "p",
+    "src"
+   ],
+   "width": 427,
+   "height": 362
+  }
+ ],
+ "wang2018cmos": [
+  {
+   "file": "wang2018cmos.svg",
+   "variant": "",
+   "source": "Fig. 1(b)",
+   "note": "M7 to M9 start the circuit and then switch off. M7 is a PMOS used as a capacitor.",
+   "kinds": [
+    "aux",
+    "hvt",
+    "load",
+    "n",
+    "p",
+    "src"
+   ],
+   "width": 561,
+   "height": 362
+  }
+ ],
+ "zhuang2020cmos": [
+  {
+   "file": "zhuang2020cmos.svg",
+   "variant": "",
+   "source": "Fig. 1",
+   "note": "All devices except M8 have thick gate oxide. M8 is a thin-oxide PMOS whose gate leakage acts as a very large resistor, and is drawn as one. A pulse on Ksta starts the circuit.",
+   "kinds": [
+    "aux",
+    "load",
+    "n",
+    "native",
+    "p",
+    "src"
+   ],
+   "width": 735,
+   "height": 372
+  }
+ ],
+ "wang2020cmos": [
+  {
+   "file": "wang2020cmos.svg",
+   "variant": "",
+   "source": "Fig. 5",
+   "note": "M10 to M12 draw off the part of the bias current that grows with supply. M7 to M9 start the circuit; M7 is a MOS capacitor. The trimming block and a test switch are not shown.",
+   "kinds": [
+    "aux",
+    "load",
+    "n",
+    "p",
+    "src"
+   ],
+   "width": 807,
+   "height": 389
+  }
+ ],
+ "qiao2022cicc": [
+  {
+   "file": "qiao2022cicc.svg",
+   "variant": "",
+   "source": "Fig. 1",
+   "note": "M10 closes a feedback loop that lets the reference drive a load. The well diode that lifts VREF at high temperature is not drawn.",
+   "kinds": [
+    "aux",
+    "load",
+    "n",
+    "native",
+    "p",
+    "src"
+   ],
+   "width": 677,
+   "height": 542
+  }
+ ],
+ "yu2022tcsii23pw": [
+  {
+   "file": "yu2022tcsii23pw.svg",
+   "variant": "",
+   "source": "Fig. 1(a)",
+   "note": "Drawn with two load devices, as fabricated. The body of M1 taps the load stack, which cancels process variation.",
+   "kinds": [
+    "aux",
+    "hvt",
+    "load",
+    "n",
+    "native",
+    "src"
+   ],
+   "width": 245,
+   "height": 472
+  }
+ ],
+ "yu2024tcasii": [
+  {
+   "file": "yu2024tcasii.svg",
+   "variant": "",
+   "source": "Fig. 2",
+   "note": "M8 feeds the supply-dependent part of the current back into M7, which compensates DIBL. The start-up circuit and a test switch are not shown.",
+   "kinds": [
+    "aux",
+    "hvt",
+    "load",
+    "n",
+    "p",
+    "src"
+   ],
+   "width": 507,
+   "height": 452
+  }
+ ],
+ "sawigun2024esserc": [
+  {
+   "file": "sawigun2024esserc.svg",
+   "variant": "",
+   "source": "Fig. 3",
+   "note": "Mio and Mlvt form an amplifier that is also the reference. Mreg regulates its supply, and Mref buffers the output.",
+   "kinds": [
+    "aux",
+    "hvt",
+    "load",
+    "n",
+    "native",
+    "p",
+    "src"
+   ],
+   "width": 543,
+   "height": 432
+  }
+ ],
+ "fassio2024esserc_event": [
+  {
+   "file": "fassio2024esserc_event.svg",
+   "variant": "",
+   "source": "Fig. 5",
+   "note": "The always-on “clone” reference. A 10-bit code tunes it to match a bandgap reference, which then sleeps until the temperature changes. The dotted line stands for more load devices.",
+   "kinds": [
+    "aux",
+    "load",
+    "n",
+    "p",
+    "src"
+   ],
+   "width": 480,
+   "height": 432
+  }
+ ],
+ "zhang2024iscas_pwlevel": [
+  {
+   "file": "zhang2024iscas_pwlevel.svg",
+   "variant": "",
+   "source": "Fig. 4, structure #3",
+   "note": "The paper builds six variants. This is the one whose specs are listed. The widths of MI and MR are set by 4-bit codes.",
+   "kinds": [
+    "aux",
+    "hvt",
+    "load",
+    "n",
+    "p",
+    "src"
+   ],
+   "width": 213,
+   "height": 312
+  }
+ ],
+ "gagliardi2025newcas": [
+  {
+   "file": "gagliardi2025newcas.svg",
+   "variant": "",
+   "source": "Fig. 1(b)",
+   "note": "M3 shields M2 from supply changes.",
+   "kinds": [
+    "aux",
+    "load",
+    "n",
+    "src"
+   ],
+   "width": 225,
+   "height": 312
+  }
+ ],
+ "gagliardi2025mwscas": [
+  {
+   "file": "gagliardi2025mwscas.svg",
+   "variant": "",
+   "source": "Fig. 1(b)",
+   "note": "M4 shields M3 from supply changes. Its gate is driven by Vx.",
+   "kinds": [
+    "aux",
+    "load",
+    "n",
+    "src"
+   ],
+   "width": 253,
+   "height": 392
+  }
+ ],
+ "lee2019hybrid": [
+  {
+   "file": "lee2019hybrid.svg",
+   "variant": "",
+   "source": "Fig. 2",
+   "note": "M4 to M6 add the PTAT part and the PNP, D1, adds the CTAT part.",
+   "kinds": [
+    "aux",
+    "load",
+    "n",
+    "native",
+    "pnp",
+    "src"
+   ],
+   "width": 219,
+   "height": 632
+  }
+ ],
+ "ji2019hybrid": [
+  {
+   "file": "ji2019hybrid.svg",
+   "variant": "",
+   "source": "Fig. 7",
+   "note": "M1 and M2 are arrays of N1 and N2 parallel devices.",
+   "kinds": [
+    "aux",
+    "load",
+    "n",
+    "native",
+    "p",
+    "pnp",
+    "src"
+   ],
+   "width": 235,
+   "height": 552
+  }
+ ],
+ "shao2021hybrid": [
+  {
+   "file": "shao2021hybrid.svg",
+   "variant": "",
+   "source": "Fig. 4",
+   "note": "Two threshold-difference pairs, MN1 with MN2 and MN3 with MN4, sit on the PNP. MA1 to MA3 correct curvature. The output trimming network and its buffer are not shown.",
+   "kinds": [
+    "aux",
+    "hvt",
+    "load",
+    "n",
+    "p",
+    "pnp",
+    "src"
+   ],
+   "width": 546,
+   "height": 642
+  }
+ ],
+ "jin2023newcas": [
+  {
+   "file": "jin2023newcas.svg",
+   "variant": "",
+   "source": "Fig. 1",
+   "note": "The paper's simplified schematic. The full circuit adds two 4-bit trimming networks and decoupling capacitors.",
+   "kinds": [
+    "aux",
+    "hvt",
+    "load",
+    "n",
+    "native",
+    "p",
+    "pnp",
+    "src"
+   ],
+   "width": 247,
+   "height": 632
+  }
+ ]
+}

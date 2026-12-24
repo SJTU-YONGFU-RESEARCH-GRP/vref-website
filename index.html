@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VREF LAB: Picowatt Voltage Reference Explorer</title>
+  <meta name="description" content="Compare 33 published picowatt CMOS voltage references, see how the 2T, SCM and hybrid architectures work, and browse 90 summarised papers.">
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="ff-progress-bar" class="ff-progress-bar"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-group" href="#fundamentals">
+        <div class="brand-badge">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M3 5l18 5M3 19l18-5"/><path d="M3 12h18" stroke-width="3.4"/></svg>
+          <span>VREF</span>
+        </div>
+        <div class="brand-meta">
+          <span class="brand-name">Picowatt Voltage Reference Explorer</span>
+          <span class="brand-sub">SJTU-YONGFU-RESEARCH-GRP</span>
+        </div>
+      </a>
+      <div class="header-actions">
+        <button id="tour-btn" class="btn-neo btn-lime" type="button" aria-label="Tour" title="Take a short tour"><span aria-hidden="true">&#129517;</span><span class="word">Tour</span></button>
+        <button id="compare-open" class="btn-neo btn-yellow" type="button" aria-label="Compare designs" title="Compare up to 3 designs (C)"><span aria-hidden="true">&#9878;</span><span class="word">Compare</span><span id="compare-count" class="badge-count">0/3</span></button>
+        <a class="btn-neo btn-cyan" href="https://github.com/SJTU-YONGFU-RESEARCH-GRP/vref-website" target="_blank" rel="noopener noreferrer" aria-label="Star on GitHub" title="Star this site on GitHub"><span aria-hidden="true">&#9733;</span><span class="word">Star</span></a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabs-bar" aria-label="Sections">
+    <div class="tabs-inner">
+      <button class="tab-btn active" type="button" data-tab="fundamentals">Fundamentals</button>
+      <button class="tab-btn" type="button" data-tab="database">Design Database</button>
+      <button class="tab-btn" type="button" data-tab="tradeoffs">Trade-offs</button>
+      <button class="tab-btn" type="button" data-tab="literature">Architecture &amp; Literature</button>
+    </div>
+  </nav>
+
+  <main class="container">
+
+    <!-- FUNDAMENTALS -->
+    <section id="tab-fundamentals" class="tab-panel active">
+      <div class="section-card">
+        <h2>What a voltage reference does</h2>
+        <div class="split">
+          <div>
+            <p class="lede">A voltage reference gives the rest of a chip one voltage that stays put while temperature, supply and process change. Comparators, ADCs and regulators all measure against it.</p>
+            <p>The usual method adds two voltages that drift in opposite directions. One falls with temperature (<strong>CTAT</strong>), such as a MOSFET threshold voltage or a BJT's emitter–base voltage. The other rises with temperature (<strong>PTAT</strong>), in proportion to the thermal voltage <span class="tex">V_T = kT/q</span>. Sizing sets the ratio so that the two slopes cancel.</p>
+            <p>In a duty-cycled IoT node the reference often stays on while everything else sleeps, so its own current sets a floor on standby power. That is the reason to push it down to picowatts.</p>
+          </div>
+          <img src="figures/ctat_ptat.svg" alt="Illustration of a falling CTAT voltage and a rising PTAT voltage adding up to a nearly flat reference voltage">
+        </div>
+      </div>
+
+      <div class="section-card">
+        <h2>Why picowatts: the subthreshold MOSFET</h2>
+        <div class="split">
+          <div>
+            <p>Below threshold (<span class="tex">V_{GS} &lt; V_{th}</span>) a MOSFET still conducts a tiny current that depends exponentially on its gate voltage. Biasing every device there brings total power down to picowatts.</p>
+            <p>Once <span class="tex">V_{DS}</span> exceeds about three thermal voltages, roughly 78&nbsp;mV at room temperature, the last factor is close to 1. The current then barely depends on <span class="tex">V_{DS}</span>, which is what lets the device act as a current source at a very low supply.</p>
+            <p>Both <span class="tex">V_{th}</span> and <span class="tex">V_T</span> change with temperature, so the circuit has to be designed to cancel them.</p>
+          </div>
+          <div>
+            <div class="eq tex-block">I_D = \frac{W}{L}\, I_o\, e^{\frac{V_{GS}-V_{th}}{\eta V_T}} \left(1 - e^{-\frac{V_{DS}}{V_T}}\right)</div>
+            <div class="eq tex-block">I_o = \mu_n C_{ox} (\eta - 1) V_T^2</div>
+            <p class="note"><span class="tex">\eta</span> is the subthreshold slope factor, <span class="tex">\mu_n</span> the mobility and <span class="tex">C_{ox}</span> the oxide capacitance per area.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-card" id="arch-basics">
+        <h2>The three picowatt architectures</h2>
+        <p class="lede">Each one stacks a self-biased current source on an active load. The type of load gives the architecture its name.</p>
+        <div class="arch-row">
+          <div class="arch-card">
+            <h3>2T <span class="tag tag-2t">Seok 2012</span></h3>
+            <img src="figures/arch_2t.svg" alt="2T schematic: native NMOS M1 with grounded gate above diode-connected NMOS M2; the output is their shared node">
+            <p>A native NMOS with its gate grounded feeds a diode-connected NMOS. The output is the node between them, and the fixed term comes from the difference of two threshold voltages.</p>
+            <div class="eq tex-block">\begin{aligned} V_{REF} ={}&amp; \frac{\eta_1 V_{th2} - \eta_2 V_{th1}}{\eta_1+\eta_2} \\ &amp;+ \frac{\eta_1\eta_2}{\eta_1+\eta_2} V_T \ln\frac{W_1 L_2 I_{o1}}{W_2 L_1 I_{o2}} \end{aligned}</div>
+          </div>
+          <div class="arch-card">
+            <h3>SCM <span class="tag tag-scm">Cordova 2016</span></h3>
+            <img src="figures/arch_scm.svg" alt="SCM schematic: native NMOS M3 above two stacked NMOS M2 and M1 whose gates share node Vx; the output is between M2 and M1">
+            <p>The load is a self-cascode MOSFET: two stacked devices sharing one gate node. Stacking raises the output resistance, and the internal node <span class="tex">V_x</span> adds a degree of freedom for compensation.</p>
+            <div class="eq tex-block">\begin{aligned} V_{REF} ={}&amp; \frac{\eta_2}{\eta_1}V_{th1} - V_{th2} + \left(1-\frac{\eta_2}{\eta_1}\right)V_x \\ &amp;+ \eta_2 V_T \ln\frac{I_{o2} W_2 L_1}{I_{o1} W_1 L_2} \end{aligned}</div>
+          </div>
+          <div class="arch-card">
+            <h3>Hybrid <span class="tag tag-hybrid">Lee 2019</span></h3>
+            <img src="figures/arch_hybrid.svg" alt="Hybrid schematic: cascode devices M5 and M6 and source M1 above three diode-connected NMOS and a diode-connected PNP">
+            <p>Diode-connected NMOS devices sit on top of a PNP transistor. The BJT's emitter–base voltage gives a well-controlled CTAT term, in exchange for more supply headroom.</p>
+            <div class="eq tex-block">\begin{aligned} V_{REF} ={}&amp; 3V_{GS2} + V_{EB} \\ \approx{}&amp; 3\left(V_{th2}-V_{th1}+\eta_2 V_T \ln\frac{W_1 L_2}{W_2 L_1}\right) + V_{EB} \end{aligned}</div>
+          </div>
+        </div>
+        <p class="note">Schematics redrawn from Fig. 1 of the review. Heavy channel bars mark native (near-zero threshold) devices. The body effect is included in V<sub>th1</sub> of the 2T equation and V<sub>th2</sub> of the SCM equation.</p>
+      </div>
+
+      <div class="section-card">
+        <h2>Where each architecture started</h2>
+        <p class="lede">These ratings describe the first published design of each type, not the limit of the architecture. Later designs improve on them with the techniques in the <button type="button" class="tag" data-goto="literature" data-scroll="tech-matrix">technique table</button>.</p>
+        <div class="table-wrap">
+          <table class="matrix" id="start-table"></table>
+        </div>
+      </div>
+
+      <div class="section-card">
+        <h2>Choosing an architecture</h2>
+        <div class="def-grid">
+          <div class="arch-card"><h3>Choose 2T for minimum power and supply</h3><p>The shortest device stack needs the least headroom. Temperature behaviour depends heavily on device choice and sizing.</p></div>
+          <div class="arch-card"><h3>Choose SCM for supply rejection</h3><p>The stacked load raises output resistance and shields the output from supply noise, especially with self-regulation or DIBL compensation.</p></div>
+          <div class="arch-card"><h3>Choose hybrid for temperature stability</h3><p>Combining MOS and BJT voltages gives more freedom to compensate temperature, if the supply has room for the taller stack.</p></div>
+        </div>
+      </div>
+
+      <div class="section-card" id="glossary">
+        <h2>How to read the specs</h2>
+        <div class="def-grid">
+          <div class="arch-card"><h3>Temperature coefficient (TC)</h3><p>Output drift per degree, in ppm/°C. Lower is better. Values here are untrimmed unless stated, and depend on the temperature range used.</p></div>
+          <div class="arch-card"><h3>Line sensitivity (LS)</h3><p>Output change per volt of DC supply change, in %/V. Lower is better.</p></div>
+          <div class="arch-card"><h3>PSRR</h3><p>How much supply ripple reaches the output, in dB. More negative is better. Values are at 100&nbsp;Hz unless marked. Good LS does not guarantee good PSRR.</p></div>
+          <div class="arch-card"><h3>σ/µ</h3><p>Chip-to-chip spread of the output, in percent. Lower is better. Untrimmed, trimmed and simulated spreads are not directly comparable, so each is labelled.</p></div>
+          <div class="arch-card"><h3>Minimum V<sub>DD</sub></h3><p>The lowest supply at which the reference still regulates. It decides whether the circuit can run straight from a harvester.</p></div>
+          <div class="arch-card"><h3>Startup time</h3><p>Time to settle within an error band of 1% or 5%. Picoamp currents charge capacitance slowly, so reported values run from under a millisecond to several seconds.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESIGN DATABASE -->
+    <section id="tab-database" class="tab-panel">
+      <div class="kpi-grid" id="kpis"></div>
+      <div class="section-card">
+        <div class="card-head">
+          <h2>Published picowatt references</h2>
+          <button id="db-csv" class="btn-neo btn-small" type="button">Export CSV</button>
+        </div>
+        <div class="toolbar">
+          <input id="db-search" class="search-input" type="search" aria-label="Search designs" placeholder="Search by author, title, venue or year">
+          <label class="field">Technique <select id="db-tech"></select></label>
+          <label class="field"><input id="db-measured" type="checkbox"> Measured power only</label>
+        </div>
+        <div class="filter-row" id="db-families"></div>
+        <div class="table-wrap"><table id="db-table"><thead></thead><tbody></tbody></table></div>
+        <p class="note"><span id="db-count"></span> <em>Italic values with *</em> are simulated. A dash means the paper does not report the value. <strong>T</strong> marks a value reported after trimming, <strong>C</strong> a spread across corner wafers. PSRR is at 100&nbsp;Hz unless a frequency is shown.</p>
+      </div>
+    </section>
+
+    <!-- TRADE-OFFS -->
+    <section id="tab-tradeoffs" class="tab-panel">
+      <div class="section-card">
+        <div class="card-head">
+          <h2 id="sc-title">Trade-offs</h2>
+          <button id="sc-svg" class="btn-neo btn-small" type="button">Download SVG</button>
+        </div>
+        <div class="filter-row" id="sc-presets"></div>
+        <div class="toolbar">
+          <label class="field">Horizontal <select id="sc-x"></select></label>
+          <label class="field">Vertical <select id="sc-y"></select></label>
+          <label class="field"><input id="sc-sim" type="checkbox" checked> Show simulated</label>
+          <label class="field"><input id="sc-line" type="checkbox" checked> Show Pareto line</label>
+        </div>
+        <div class="filter-row" id="sc-families"></div>
+        <div id="scatter" class="chart-box"></div>
+        <div class="legend" id="sc-legend"></div>
+        <p class="note" id="sc-note"></p>
+        <div id="pt-detail"></div>
+      </div>
+      <div class="section-card">
+        <h2>Reading these charts</h2>
+        <ul>
+          <li><strong>Lower left is better on every axis.</strong> The Pareto line joins measured designs that no other measured design beats on both axes at once.</li>
+          <li><strong>Low LS and strong PSRR are different achievements.</strong> LS is a DC property that comes from supply-insensitive biasing. PSRR at 100&nbsp;Hz can also be improved with cascoding or an output capacitor.</li>
+          <li><strong>Test conditions differ between papers.</strong> Temperature range, sample count and supply range all vary, so treat small gaps between points as ties.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ARCHITECTURE & LITERATURE -->
+    <section id="tab-literature" class="tab-panel">
+      <div class="section-card">
+        <h2>Architecture families</h2>
+        <div class="arch-grid" id="fam-cards"></div>
+      </div>
+      <div class="section-card" id="tech-matrix">
+        <h2>Compensation techniques by architecture</h2>
+        <p class="lede">Select a count to see those designs in the database.</p>
+        <div class="table-wrap"><table class="matrix" id="tech-table"></table></div>
+        <p class="note">✓ published for that architecture, △ should work but not widely demonstrated, ✕ not directly applicable. Counts are designs in the database that use the technique.</p>
+      </div>
+      <div class="section-card">
+        <h2>When the papers were published</h2>
+        <div id="history" class="chart-box"></div>
+        <div class="legend" id="history-legend"></div>
+      </div>
+      <div class="section-card" id="papers">
+        <h2>All papers</h2>
+        <div class="toolbar">
+          <input id="ref-search" class="search-input" type="search" aria-label="Search papers" placeholder="Search by title, author, venue, year or DOI">
+        </div>
+        <div class="filter-row" id="ref-families"></div>
+        <div class="table-wrap"><table id="ref-table"><thead></thead><tbody></tbody></table></div>
+        <p class="note" id="ref-count"></p>
+      </div>
+    </section>
+
+    <noscript><div class="section-card">This site needs JavaScript to load its tables and charts.</div></noscript>
+  </main>
+
+  <footer class="site">
+    <p>Specs, equations and architecture ratings come from K. K. Cheah et al., “Picowatt CMOS Voltage References for IoT Applications: A Review of Architectures, Compensation Techniques, and Performance Tradeoffs,” <em>Integrated Circuits and Systems</em>, 2026, <a class="design-link" href="https://doi.org/10.23919/ICS.2026.3717584" target="_blank" rel="noopener noreferrer">doi:10.23919/ICS.2026.3717584</a> (CC BY 4.0). Paper summaries are AI-assisted; check the original paper before relying on them.</p>
+  </footer>
+
+  <div class="ff-float-nav">
+    <div id="ff-toc-panel" class="ff-toc-panel">
+      <div class="ff-toc-header"><span>On this tab</span></div>
+      <ul id="ff-toc-list" class="ff-toc-list"></ul>
+    </div>
+    <div class="ff-float-btns">
+      <button id="ff-toc-trigger" class="btn-neo btn-yellow btn-small" type="button" aria-expanded="false" aria-controls="ff-toc-panel" title="Contents (T)">Contents <span id="ff-toc-pct" class="badge-count">0%</span></button>
+      <button id="ff-back-to-top" class="btn-neo btn-cyan btn-small" type="button" style="display:none;">&uarr; Top</button>
+    </div>
+  </div>
+
+  <dialog id="compare" class="compare" aria-labelledby="cmp-title">
+    <div class="card-head">
+      <h2 id="cmp-title" style="font-size:1.2rem;">Compare designs</h2>
+      <div class="btn-row">
+        <button id="cmp-clear" class="btn-neo btn-small" type="button">Clear</button>
+        <button id="cmp-close" class="btn-neo btn-yellow btn-small" type="button">Close</button>
+      </div>
+    </div>
+    <div class="btn-row" id="cmp-selects" style="margin-bottom:12px;"></div>
+    <div id="cmp-body"></div>
+  </dialog>
+
+  <div id="tip" class="tip" role="status"></div>
+
+  <script src="vendor/katex/katex.min.js"></script>
+  <script src="common.js"></script>
+  <script src="charts.js"></script>
+  <script src="app.js"></script>
+  <script src="tour.js"></script>
+</body>
+</html>

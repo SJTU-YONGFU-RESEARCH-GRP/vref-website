@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-66 -92 472.6 322" width="472.6" height="322" role="img" aria-label="Core circuit of Bhattacharjee 2022, redrawn">
+<title>Core circuit of Bhattacharjee 2022, redrawn</title>
+<rect x="-52" y="5" width="114" height="160" rx="9" fill="#dcebf5"/>
+<rect x="138" y="-35" width="114" height="70" rx="9" fill="#fff0b9"/>
+<rect x="138" y="45" width="114" height="70" rx="9" fill="#dcebf5"/>
+<rect x="138" y="125" width="114" height="70" rx="9" fill="#e2dfff"/>
+<polyline points="0,-60 190,-60" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="82,-60 108,-60" fill="none" stroke="#151b20" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="95" y="-68" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#151b20" text-anchor="middle">V<tspan font-size='72%' dy='3'>DD</tspan></text>
+<polyline points="190,-60 190,-30" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,-60 0,10" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="95,-60 95,-20" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,10 0,27 14,27" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,70 0,53 14,53" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="14,22 14,58" fill="none" stroke="#151b20" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="21,26 21,54" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="26" cy="40" r="4" fill="#fffaf0" stroke="#151b20" stroke-width="1.8"/>
+<polyline points="30,40 40,40" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="-9" y="45" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#151b20" text-anchor="end">M4</text>
+<polyline points="40,40 190,40" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,70 0,100" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,100 0,117 -14,117" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,160 0,143 -14,143" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-14,112 -14,148" fill="none" stroke="#151b20" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-21,116 -21,144" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="-26" cy="130" r="4" fill="#fffaf0" stroke="#151b20" stroke-width="1.8"/>
+<polyline points="-30,130 -40,130" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-40,130 -40,90 0,90" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="9" y="135" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#151b20" text-anchor="start">M5</text>
+<polyline points="0,160 0,180" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-10,180 10,180" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-6,184 6,184" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="-2.5,188 2.5,188" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,80 150,80" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="95,-20 95,-4" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="95,4 95,20" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="83,-4 107,-4" fill="none" stroke="#151b20" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="83,4 107,4" fill="none" stroke="#151b20" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="112" y="5" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#151b20" text-anchor="start">Cx</text>
+<polyline points="95,20 95,40" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="95,40 95,56" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="95,64 95,80" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="83,56 107,56" fill="none" stroke="#151b20" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="83,64 107,64" fill="none" stroke="#151b20" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="112" y="65" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#151b20" text-anchor="start">Cy</text>
+<polyline points="95,80 95,110" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="95,110 95,126" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="95,134 95,150" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="83,126 107,126" fill="none" stroke="#151b20" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="83,134 107,134" fill="none" stroke="#151b20" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="112" y="135" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#151b20" text-anchor="start">Cz</text>
+<polyline points="85,150 105,150" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="89,154 101,154" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="92.5,158 97.5,158" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="190,-30 190,-13 176,-13" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="190,30 190,13 176,13" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="176,-18 176,18" fill="none" stroke="#151b20" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="169,-14 169,14" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="164" cy="0" r="4" fill="#fffaf0" stroke="#151b20" stroke-width="1.8"/>
+<polyline points="160,0 150,0" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150,0 150,-40 190,-40" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="199" y="5" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#151b20" text-anchor="start">M1</text>
+<polyline points="190,30 190,50" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="190,50 190,67 176,67" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="190,110 190,93 176,93" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="176,62 176,98" fill="none" stroke="#151b20" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="169,66 169,94" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="164" cy="80" r="4" fill="#fffaf0" stroke="#151b20" stroke-width="1.8"/>
+<polyline points="160,80 150,80" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="199" y="85" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#151b20" text-anchor="start">M3</text>
+<polyline points="190,110 190,130" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="190,130 190,147 176,147" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="190,190 190,173 176,173" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="176,142 176,178" fill="none" stroke="#151b20" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="167.5,146 167.5,174" fill="none" stroke="#151b20" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="167.5,160 150,160" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150,160 150,120 190,120" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="176,160 210,160" fill="none" stroke="#151b20" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="199" y="151" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#151b20" text-anchor="start">M2</text>
+<polyline points="190,190 190,210" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="180,210 200,210" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="184,214 196,214" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="187.5,218 192.5,218" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="210,160 222,160" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="227" y="165" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#151b20" text-anchor="start">V<tspan font-size='72%' dy='3'>BODY</tspan></text>
+<polyline points="190,120 346,120" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="350" cy="120" r="4" fill="#fffaf0" stroke="#151b20" stroke-width="2"/>
+<text x="359" y="125" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#151b20" text-anchor="start">V<tspan font-size='72%' dy='3'>REF</tspan></text>
+<polyline points="310,120 310,130" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="310,130 310,146" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="310,154 310,170" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="298,146 322,146" fill="none" stroke="#151b20" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="298,154 322,154" fill="none" stroke="#151b20" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="327" y="155" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#151b20" text-anchor="start">CL</text>
+<text x="327" y="168" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#536471" text-anchor="start">10 pF</text>
+<polyline points="300,170 320,170" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="304,174 316,174" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="307.5,178 312.5,178" fill="none" stroke="#151b20" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="80" r="3.4" fill="#151b20"/>
+<circle cx="0" cy="90" r="3.4" fill="#151b20"/>
+<circle cx="95" cy="-60" r="3.4" fill="#151b20"/>
+<circle cx="95" cy="40" r="3.4" fill="#151b20"/>
+<circle cx="95" cy="80" r="3.4" fill="#151b20"/>
+<circle cx="190" cy="-40" r="3.4" fill="#151b20"/>
+<circle cx="190" cy="40" r="3.4" fill="#151b20"/>
+<circle cx="190" cy="120" r="3.4" fill="#151b20"/>
+<circle cx="310" cy="120" r="3.4" fill="#151b20"/>
+</svg>

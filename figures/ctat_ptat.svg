@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" role="img" aria-label="Illustration: a falling CTAT voltage plus a rising PTAT voltage gives a nearly flat reference">
+<title>Illustration: a falling CTAT voltage plus a rising PTAT voltage gives a nearly flat reference</title>
+<line x1="58" x2="400" y1="250.0" y2="250.0" stroke="#151b20" stroke-opacity=".14"/>
+<line x1="58" x2="400" y1="193.5" y2="193.5" stroke="#151b20" stroke-opacity=".14"/>
+<line x1="58" x2="400" y1="137.0" y2="137.0" stroke="#151b20" stroke-opacity=".14"/>
+<line x1="58" x2="400" y1="80.5" y2="80.5" stroke="#151b20" stroke-opacity=".14"/>
+<line x1="58" x2="400" y1="24.0" y2="24.0" stroke="#151b20" stroke-opacity=".14"/>
+<polyline points="58.0,98.4 68.4,99.4 78.7,100.4 89.1,101.4 99.5,102.4 109.8,103.4 120.2,104.3 130.5,105.3 140.9,106.3 151.3,107.3 161.6,108.3 172.0,109.3 182.4,110.3 192.7,111.4 203.1,112.4 213.5,113.4 223.8,114.4 234.2,115.4 244.5,116.4 254.9,117.5 265.3,118.5 275.6,119.5 286.0,120.5 296.4,121.6 306.7,122.6 317.1,123.6 327.5,124.7 337.8,125.7 348.2,126.8 358.5,127.8 368.9,128.8 379.3,129.9 389.6,130.9 400.0,132.0" fill="none" stroke="#c9472b" stroke-width="2.4"/>
+<text x="410" y="136.9768607068868" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#151b20" text-anchor="start">CTAT: V<tspan font-size='10' dy='3'>th</tspan><tspan dy='-3'> or V</tspan><tspan font-size='10' dy='3'>EB</tspan></text>
+<polyline points="58.0,202.6 68.4,201.6 78.7,200.5 89.1,199.5 99.5,198.5 109.8,197.5 120.2,196.5 130.5,195.5 140.9,194.4 151.3,193.4 161.6,192.4 172.0,191.4 182.4,190.4 192.7,189.4 203.1,188.3 213.5,187.3 223.8,186.3 234.2,185.3 244.5,184.3 254.9,183.3 265.3,182.2 275.6,181.2 286.0,180.2 296.4,179.2 306.7,178.2 317.1,177.2 327.5,176.1 337.8,175.1 348.2,174.1 358.5,173.1 368.9,172.1 379.3,171.1 389.6,170.0 400.0,169.0" fill="none" stroke="#0d9488" stroke-width="2.4"/>
+<text x="410" y="174.01629000000003" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#151b20" text-anchor="start">PTAT: ∝ V<tspan font-size='10' dy='3'>T</tspan></text>
+<polyline points="58.0,51.0 68.4,51.0 78.7,50.9 89.1,50.9 99.5,50.9 109.8,50.8 120.2,50.8 130.5,50.8 140.9,50.8 151.3,50.8 161.6,50.7 172.0,50.7 182.4,50.7 192.7,50.7 203.1,50.7 213.5,50.7 223.8,50.7 234.2,50.7 244.5,50.7 254.9,50.7 265.3,50.7 275.6,50.7 286.0,50.7 296.4,50.8 306.7,50.8 317.1,50.8 327.5,50.8 337.8,50.8 348.2,50.9 358.5,50.9 368.9,50.9 379.3,50.9 389.6,51.0 400.0,51.0" fill="none" stroke="#151b20" stroke-width="3"/>
+<text x="410" y="55.99315070688681" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#151b20" text-anchor="start">Sum: V<tspan font-size='10' dy='3'>REF</tspan></text>
+<polyline points="58,24 58,250 400,250" fill="none" stroke="#151b20" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="58.0" y="268" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#536471" text-anchor="middle">−40</text>
+<text x="140.9090909090909" y="268" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#536471" text-anchor="middle">0</text>
+<text x="223.8181818181818" y="268" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#536471" text-anchor="middle">40</text>
+<text x="306.72727272727275" y="268" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#536471" text-anchor="middle">80</text>
+<text x="400.0" y="268" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#536471" text-anchor="middle">125</text>
+<text x="229.0" y="288" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#151b20" text-anchor="middle">Temperature (°C)</text>
+<text transform="translate(30 137.0) rotate(-90)" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#151b20" text-anchor="middle">Voltage (illustrative)</text>
+</svg>
