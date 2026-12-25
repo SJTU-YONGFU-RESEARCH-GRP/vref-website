@@ -138,9 +138,9 @@ function drawScatter(el, designs, { x, y, line, selected, onSelect }) {
 }
 
 const HISTORY_GROUPS = [
-  { name: 'Picowatt references in the database', color: '#151b20', test: p => p.has_specs },
-  { name: 'Other voltage-reference papers', color: '#7b8a96', test: p => !p.has_specs && !['bodybias', 'application'].includes(p.family) },
-  { name: 'Background: IoT systems and body bias', color: '#c9d0d4', test: p => ['bodybias', 'application'].includes(p.family) },
+  { name: 'Picowatt references in the database', color: '#22bfd7', test: p => p.has_specs },
+  { name: 'Other voltage-reference papers', color: '#ffc83e', test: p => !p.has_specs && !['bodybias', 'application'].includes(p.family) },
+  { name: 'Background: IoT systems and body bias', color: '#b7df69', test: p => ['bodybias', 'application'].includes(p.family) },
 ];
 
 function drawHistory(el, legendEl, papers) {
@@ -154,10 +154,10 @@ function drawHistory(el, legendEl, papers) {
   const W = 900, H = 320, l = 46, r = W - 12, t = 24, b = H - 36;
   const top = Math.ceil(Math.max(...bins.map(d => d.total)) / 10) * 10;
   const y = v => b - (v / top) * (b - t), step = (r - l) / bins.length, bw = Math.min(54, step * 0.62);
-  let svg = '';
+  let svg = `<rect x="${l}" y="${t}" width="${r - l}" height="${b - t}" fill="${PAPER}" stroke="${INK}" stroke-width="2"/>`;
   for (let v = 0; v <= top; v += 10) {
-    svg += `<line x1="${l}" x2="${r}" y1="${y(v)}" y2="${y(v)}" stroke="${INK}" stroke-opacity="${v ? 0.12 : 0.6}"/>
-      <text x="${l - 8}" y="${y(v) + 4}" text-anchor="end" font-size="12.5" font-weight="600" fill="#536471">${v}</text>`;
+    svg += `<line x1="${l}" x2="${r}" y1="${y(v)}" y2="${y(v)}" stroke="${INK}" stroke-opacity="${v ? 0.16 : 0.6}" ${v ? 'stroke-dasharray="4 4"' : ''}/>
+      <text x="${l - 8}" y="${y(v) + 4}" text-anchor="end" font-size="12" font-weight="700" font-family="JetBrains Mono, monospace" fill="${INK}">${v}</text>`;
   }
   bins.forEach((d, i) => {
     const x = l + step * i + (step - bw) / 2;
@@ -166,15 +166,15 @@ function drawHistory(el, legendEl, papers) {
       if (!n) return;
       const y1 = y(sum), y0 = y(sum + n);
       sum += n;
-      svg += `<rect class="bar" data-tip="${esc(`<b>${d.label}</b>${HISTORY_GROUPS[k].name}: ${n}`)}" x="${x}" y="${y0 + 1}" width="${bw}" height="${Math.max(1, y1 - y0 - 2)}" rx="2" fill="${HISTORY_GROUPS[k].color}"/>`;
+      svg += `<rect class="bar" data-tip="${esc(`<b>${d.label}</b>${HISTORY_GROUPS[k].name}: ${n}`)}" x="${x}" y="${y0}" width="${bw}" height="${Math.max(1, y1 - y0)}" fill="${HISTORY_GROUPS[k].color}" stroke="${INK}" stroke-width="1.5"/>`;
     });
-    if (d.total) svg += `<text x="${x + bw / 2}" y="${y(d.total) - 6}" text-anchor="middle" font-size="13" font-weight="700" fill="${INK}">${d.total}</text>`;
-    svg += `<text x="${x + bw / 2}" y="${b + 20}" text-anchor="middle" font-size="12.5" font-weight="600" fill="#536471">${d.label}</text>`;
+    if (d.total) svg += `<text x="${x + bw / 2}" y="${y(d.total) - 6}" text-anchor="middle" font-size="12.5" font-weight="800" font-family="JetBrains Mono, monospace" fill="${INK}">${d.total}</text>`;
+    svg += `<text x="${x + bw / 2}" y="${b + 20}" text-anchor="middle" font-size="12" font-weight="700" font-family="JetBrains Mono, monospace" fill="${INK}">${d.label}</text>`;
   });
   el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Papers in the library per five-year period, from ${first} to ${last}">${svg}</svg>`;
   $$('.bar', el).forEach(bar => {
     bar.addEventListener('pointermove', e => tip.show(bar.dataset.tip, e.clientX, e.clientY));
     bar.addEventListener('pointerleave', () => tip.hide());
   });
-  legendEl.innerHTML = HISTORY_GROUPS.map(g => `<span><svg width="13" height="13" aria-hidden="true"><rect width="13" height="13" rx="2" fill="${g.color}"/></svg>${g.name}</span>`).join('');
+  legendEl.innerHTML = HISTORY_GROUPS.map(g => `<span><svg width="14" height="14" aria-hidden="true"><rect x="1" y="1" width="12" height="12" rx="2" fill="${g.color}" stroke="${INK}" stroke-width="1.5"/></svg>${g.name}</span>`).join('');
 }
