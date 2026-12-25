@@ -669,7 +669,11 @@ dialog.compare::backdrop { background: rgba(21, 27, 32, 0.62); }
 .pc { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
 footer.site { max-width: 1260px; margin: 0 auto; padding: 6px 20px 90px; }
 .cite-card { background: var(--yellow-soft); border: var(--border-ink); border-radius: var(--radius-md); box-shadow: var(--hard-shadow-sm); padding: 14px 18px; color: var(--ink); font-size: 0.9rem; font-weight: 700; }
-.cite-card p { margin: 4px 0 0; }
+.cite-card p { margin: 6px 0 0; }
+.cite-abstract { font-weight: 500; font-size: 0.85rem; line-height: 1.5; color: var(--ink-light); }
+.cite-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; margin-top: 10px; padding-top: 10px; border-top: 1.5px solid rgba(21, 27, 32, 0.16); font-size: 0.82rem; }
+.cite-topics { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.cite-key { font-family: var(--font-mono); font-weight: 800; font-size: 0.78rem; }
 .cite-label { display: inline-block; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.05em; background: var(--yellow); border: var(--border-ink-sm); border-radius: var(--radius-sm); padding: 2px 8px; }
 
 .ff-tour-actions .btn-neo { padding: 5px 12px; font-size: 0.78rem; }
