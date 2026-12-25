@@ -114,12 +114,18 @@ function headRow(columns, state) {
   }).join('')}</tr>`;
 }
 
+function dbDesignName(d) {
+  const first = (paperById[d.paper]?.authors || '').split(/,| and |;| et al/)[0].trim();
+  const last = first.split(/\s+/).pop();
+  return last ? `${last} ${d.year}` : d.label;
+}
+
 function renderDb() {
   const rows = dbRows();
   $('#db-table thead').innerHTML = headRow(DB_COLUMNS, db);
   $('#db-table tbody').innerHTML = rows.map(d => `<tr>${DB_COLUMNS.map(c => {
     if (c.key === 'label') {
-      return `<td><span class="pick"><input type="checkbox" data-pick="${d.id}" ${compare.includes(d.id) ? 'checked' : ''} aria-label="Compare ${esc(d.label)}">${paperLink(d.paper, d.label)}</span></td>`;
+      return `<td><span class="pick"><input type="checkbox" data-pick="${d.id}" ${compare.includes(d.id) ? 'checked' : ''} aria-label="Compare ${esc(d.label)}">${paperLink(d.paper, dbDesignName(d))}</span></td>`;
     }
     if (c.key === 'family') return `<td>${tag(d.family)}</td>`;
     if (c.metric) return `<td class="num">${metricHtml(d, c.key)}</td>`;
